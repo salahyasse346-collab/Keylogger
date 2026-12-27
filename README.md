@@ -38,8 +38,9 @@ The project reads keyboard events directly from Linux input devices, converts su
 Clone the repository:
 
 ```bash
-git clone https://github.com/USERNAME/REPOSITORY.git
-cd REPOSITORY
+
+https://github.com/salahyasse346-collab/Keylogger.git
+
 ```
 
 Install the required dependency:
